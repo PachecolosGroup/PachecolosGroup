@@ -20,20 +20,6 @@ With a background in **graphic design** and **illustration**, I bring a creative
 - **Version Control**: [Git](https://git-scm.com/).  
 - **Tools**: [Visual Studio Code](https://code.visualstudio.com/), [Webflow](https://webflow.com/), WordPress, [Elementor](https://elementor.com/).  
 
----
-
-### 🦣 What I Bring to the Table  
-- **Front-End Development**: Expertise in crafting clean, responsive, and accessible websites.  
-- **UX/UI Design**: Designing intuitive, user-centered interfaces.  
-- **Creative Vision**: Integrating illustration and graphic design to create visually captivating projects.  
-
----
-
-### 🏄 Fun Facts About Me  
-When I’m not coding or designing, you’ll find me:  
-- 🎮 Gaming (Dofus, Supervive, Wakfu).  
-- 🎨 Sketching and illustrating.  
-- 🎧 Jamming to my favorite playlists.  
 
 ---
 
